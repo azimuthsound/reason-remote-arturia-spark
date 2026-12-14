@@ -1,0 +1,277 @@
+Propellerhead Remote Mapping File
+File Format Version	1.0.0
+Control Surface Manufacturer	Arturia
+Control Surface Model	Spark Drums
+Map Version	1.0.0
+
+
+
+// REDRUM
+// ______________
+
+Scope	Propellerheads	Redrum Drum Computer	
+	
+// GROUPS
+
+Define Group	Mode	BankA	BankB
+
+Map	Select Button		Mode=BankA
+Map	Pad Switch Button		Mode=BankB
+
+
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+
+Map	Volume Encoder		Master Level
+
+Map	Encoder Drum 1 P1		Drum 1 Level					BankA
+Map	Encoder Drum 2 P1		Drum 2 Level					BankA
+Map	Encoder Drum 3 P1		Drum 3 Level					BankA
+Map	Encoder Drum 4 P1		Drum 4 Level					BankA
+Map	Encoder Drum 5 P1		Drum 5 Level					BankA
+Map	Encoder Drum 6 P1		Drum 6 Level					BankA
+Map	Encoder Drum 7 P1		Drum 7 Level					BankA
+Map	Encoder Drum 8 P1		Drum 8 Level					BankA
+Map	Encoder Drum 1 P1		Drum 9 Level					BankB
+Map	Encoder Drum 2 P1		Drum 10 Level					BankB
+
+Map	Encoder Drum 1 P2		Drum 1 Length					BankA
+Map	Encoder Drum 2 P2		Drum 2 Length					BankA
+Map	Encoder Drum 3 P2		Drum 3 Length					BankA
+Map	Encoder Drum 4 P2		Drum 4 Length					BankA
+Map	Encoder Drum 5 P2		Drum 5 Length					BankA
+Map	Encoder Drum 6 P2		Drum 6 Length					BankA
+Map	Encoder Drum 7 P2		Drum 7 Length					BankA
+Map	Encoder Drum 8 P2		Drum 8 Length					BankA
+Map	Encoder Drum 1 P2		Drum 9 Length					BankB
+Map	Encoder Drum 2 P2		Drum 10 Length					BankB
+
+Map	Encoder Drum 1 P3		Drum 1 Pitch					BankA
+Map	Encoder Drum 2 P3		Drum 2 Pitch					BankA
+Map	Encoder Drum 3 P3		Drum 3 Pitch					BankA
+Map	Encoder Drum 4 P3		Drum 4 Pitch					BankA
+Map	Encoder Drum 5 P3		Drum 5 Pitch					BankA
+Map	Encoder Drum 6 P3		Drum 6 Pitch					BankA
+Map	Encoder Drum 7 P3		Drum 7 Pitch					BankA
+Map	Encoder Drum 8 P3		Drum 8 Pitch					BankA
+Map	Encoder Drum 1 P3		Drum 9 Pitch					BankB
+Map	Encoder Drum 2 P3		Drum 10 Pitch					BankB
+
+
+
+// KONG
+
+Scope	Propellerheads	Kong Drum Designer			
+Define Group	PadMode	PadToggleOff	PadToggleOn
+
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+
+Map	Dial		Select Patch Delta
+
+//< quick hack to get the correct pads light up while the "hidden" ones light the Select LEDs
+Map	Pad Switch Button		PadMode=PadToggleOn					PadToggleOff
+Map	Pad Switch Button		PadMode=PadToggleOff					PadToggleOn
+
+Map	Volume Encoder		Master Level
+
+//Map	Pad 1 Light		Pad 1 Hit Indication					PadToggleOff
+//Map	Pad 2 Light		Pad 2 Hit Indication					PadToggleOff
+//Map	Pad 3 Light		Pad 3 Hit Indication					PadToggleOff
+//Map	Pad 4 Light		Pad 4 Hit Indication					PadToggleOff
+//Map	Pad 5 Light		Pad 5 Hit Indication					PadToggleOff
+//Map	Pad 6 Light		Pad 6 Hit Indication					PadToggleOff
+//Map	Pad 7 Light		Pad 7 Hit Indication					PadToggleOff
+//Map	Pad 8 Light		Pad 8 Hit Indication					PadToggleOff
+Map	Track Select LED 1		Pad 9 Hit Indication					PadToggleOff
+Map	Track Select LED 2		Pad 10 Hit Indication					PadToggleOff
+Map	Track Select LED 3		Pad 11 Hit Indication					PadToggleOff
+Map	Track Select LED 4		Pad 12 Hit Indication					PadToggleOff
+Map	Track Select LED 5		Pad 13 Hit Indication					PadToggleOff
+Map	Track Select LED 6		Pad 14 Hit Indication					PadToggleOff
+Map	Track Select LED 7		Pad 15 Hit Indication					PadToggleOff
+Map	Track Select LED 8		Pad 16 Hit Indication					PadToggleOff
+
+Map	Track Select LED 1		Pad 1 Hit Indication					PadToggleOn
+Map	Track Select LED 2		Pad 2 Hit Indication					PadToggleOn
+Map	Track Select LED 3		Pad 3 Hit Indication					PadToggleOn
+Map	Track Select LED 4		Pad 4 Hit Indication					PadToggleOn
+Map	Track Select LED 5		Pad 5 Hit Indication					PadToggleOn
+Map	Track Select LED 6		Pad 6 Hit Indication					PadToggleOn
+Map	Track Select LED 7		Pad 7 Hit Indication					PadToggleOn
+Map	Track Select LED 8		Pad 8 Hit Indication					PadToggleOn
+//Map	Pad 1 Light		Pad 9 Hit Indication					PadToggleOn
+//Map	Pad 2 Light		Pad 10 Hit Indication					PadToggleOn
+//Map	Pad 3 Light		Pad 11 Hit Indication					PadToggleOn
+//Map	Pad 4 Light		Pad 12 Hit Indication					PadToggleOn
+//Map	Pad 5 Light		Pad 13 Hit Indication					PadToggleOn
+//Map	Pad 6 Light		Pad 14 Hit Indication					PadToggleOn
+//Map	Pad 7 Light		Pad 15 Hit Indication					PadToggleOn
+//Map	Pad 8 Light		Pad 16 Hit Indication					PadToggleOn
+
+
+
+
+// TR909
+// ______________
+
+Scope	Quadelectra Audioworx	com.quadelectra.Jackbox909
+
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+
+Map	Volume Encoder		Volume
+
+//BD
+Map	Encoder Drum 1 P1		Bassdrum Tune		
+Map	Encoder Drum 1 P2		Bassdrum Attack		
+Map	Encoder Drum 1 P3		Bassdrum Decay		
+// Map	Encoder Drum 1 P3		Bassdrum Level		
+
+//SD
+Map	Encoder Drum 2 P1		Snare Tune		
+Map	Encoder Drum 2 P2		Snare Tone		
+Map	Encoder Drum 2 P3		Snare Snappy		
+// Map	Encoder Drum 2 P3		Snare Level
+
+//TOMS
+
+Map	Encoder Drum 3 P1		Low Tom Level		
+Map	Encoder Drum 3 P2		Low Tom Tune		
+Map	Encoder Drum 3 P3		Low Tom Decay		
+
+Map	Encoder Drum 4 P1		Mid Tom Level		
+Map	Encoder Drum 4 P2		Mid Tom Tune		
+Map	Encoder Drum 4 P3		Mid Tom Decay		
+
+Map	Encoder Drum 5 P1		Hi Tom Level		
+Map	Encoder Drum 5 P2		Hi Tom Tune		
+Map	Encoder Drum 5 P3		Hi Tom Decay		
+
+//RS HC
+Map	Encoder Drum 6 P1		Rimshot Level	
+Map	Encoder Drum 6 P2		Handclap Level		
+// Map	Encoder Drum 6 P3		MAP		
+	
+//HH
+Map	Encoder Drum 7 P1		Hihat Level		
+Map	Encoder Drum 7 P2		Hihat Open Decay		
+Map	Encoder Drum 7 P3		Hihat Closed Decay		
+
+//RC CC
+Map	Encoder Drum 8 P1		Ride Cymbal Level		
+// Map	Encoder Drum 8 P1		Crash Cymbal Level		
+Map	Encoder Drum 8 P2		Crash Cymbal Tune		
+Map	Encoder Drum 8 P3		Ride Cymbal Tune		
+
+
+
+// TR808
+// ______________
+
+Scope	Quadelectra Audioworx	com.quadelectra.Jackbox808
+	
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+
+Map	Volume Encoder		Volume
+
+//BD
+Map	Encoder Drum 1 P1		BD Level		
+Map	Encoder Drum 1 P2		BD Tune
+Map	Encoder Drum 1 P3		BD Decay				
+
+//SD
+Map	Encoder Drum 2 P1		SD Level		
+Map	Encoder Drum 2 P2		SD Tune		
+Map	Encoder Drum 2 P3		SD Snappy		
+
+//TOMS
+
+Map	Encoder Drum 3 P1		LT / LC Level		
+Map	Encoder Drum 3 P2		LT / LC Tune		
+Map	Encoder Drum 3 P3		LT / LC Switch		
+
+Map	Encoder Drum 4 P1		MT/ MC Level		
+Map	Encoder Drum 4 P2		MT / MC Tune		
+Map	Encoder Drum 4 P3		MT / MC Switch	
+
+Map	Encoder Drum 5 P1		HT / HC Level		
+Map	Encoder Drum 5 P2		HT / HC Tune		
+Map	Encoder Drum 5 P3		HT / HC Switch		
+
+//RS HC
+Map	Encoder Drum 6 P1		RS / CL Level	
+Map	Encoder Drum 6 P2		CP / MA Level		
+Map	Encoder Drum 6 P3		CB Level		
+	
+//HH
+Map	Encoder Drum 7 P1		OH Level		
+Map	Encoder Drum 7 P2		CH Level		
+Map	Encoder Drum 7 P3		OH Decay		
+
+//RC CC
+Map	Encoder Drum 8 P1		CY Level		
+Map	Encoder Drum 8 P2		CY Tune		
+Map	Encoder Drum 8 P3		CY Decay		
+
+
+
+// TR707
+// ______________
+
+Scope	Quadelectra Audioworx	com.quadelectra.JackBox707
+	
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+
+Map	Volume Encoder		Volume
+
+Map	Encoder Drum 1 P1		BD Level					
+Map	Encoder Drum 2 P1		SD Level		
+Map	Encoder Drum 3 P1		LT Level		
+Map	Encoder Drum 4 P1		MT Level	
+Map	Encoder Drum 5 P1		HT Level		
+Map	Encoder Drum 6 P1		RIM / COW Level	
+Map	Encoder Drum 6 P2		HCLAP / TAMB Level	
+Map	Encoder Drum 7 P1		HH Level		
+Map	Encoder Drum 8 P1		RIDE Level
+Map	Encoder Drum 8 P2		CRASH Level		
+
+
+// TR727
+// ______________
+
+Scope	Quadelectra Audioworx	com.quadelectra.JackBox727
+	
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+
+Map	Volume Encoder		Main Volume
+
+Map	Encoder Drum 1 P1		BG Level					
+Map	Encoder Drum 2 P1		HCG Level		
+Map	Encoder Drum 3 P1		LCG Level		
+Map	Encoder Drum 4 P1		LTIMB Level	
+Map	Encoder Drum 4 P2		HTIMB Level	
+Map	Encoder Drum 5 P1		AG Level		
+Map	Encoder Drum 6 P1		CS / MC Level	
+Map	Encoder Drum 7 P1		WHIS Level		
+Map	Encoder Drum 8 P1		QJDA Level
+Map	Encoder Drum 8 P2		CHME Level		
+
+
+// RZ-1
+// ______________
+
+Scope	Quadelectra Audioworx	com.quadelectra.JackBoxRZi
+	
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+
+Map	Volume Encoder		Main Volume
+
+Map	Encoder Drum 1 P1		BD Level					
+Map	Encoder Drum 2 P1		RIM / SD Level		
+Map	Encoder Drum 3 P1		TOM1 Level		
+Map	Encoder Drum 3 P2		TOM2 Level	
+Map	Encoder Drum 3 P3		TOM3 Level		
+Map	Encoder Drum 4 P1		SAMPLE 1-2 Level	
+Map	Encoder Drum 5 P1		SAMPLE 3-4 Level	
+Map	Encoder Drum 6 P1		CLAPS / RIDE Level	
+Map	Encoder Drum 7 P1		CLOSED HH / OPEN HH Level		
+Map	Encoder Drum 8 P1		COWBELL / CRASH Level
+

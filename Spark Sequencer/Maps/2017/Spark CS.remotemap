@@ -1,0 +1,390 @@
+Propellerhead Remote Mapping File
+File Format Version	1.0.0
+Control Surface Manufacturer	Arturia
+Control Surface Model	Spark CS
+Map Version	1.0.0
+
+
+Scope	Propellerheads	Master Keyboard
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+Map	Touchpad Y		Mod Wheel
+
+
+Scope	Propellerheads	Reason Document			
+//Define Group	DialMode	ProjMode	KitMode	InstrMode
+ Define Group	PadMode	PadToggleOff	PadToggleOn
+Define Group	SelectState	SelectOff	SelectOn
+
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+
+Map	Select Button		SelectState=SelectOn
+// Map	Select Button Release		SelectState=SelectOff
+
+Map	Stop Button		Stop					SelectOn
+Map	Stop Button		Stop					SelectOff
+Map	Stop Release		Goto Left Locator					SelectOn
+Map	Stop Release		Return To Zero					SelectOff
+
+Map	PausePlay Button		Play					SelectOn
+Map	PausePlay Button		Play					SelectOff
+
+Map	Record Button		Record					SelectOn
+Map	Record Button		Record					SelectOff
+
+
+
+
+// REDRUM
+// ______________
+
+Scope	Propellerheads	Redrum Drum Computer	
+	
+// GROUPS
+
+Define Group	Mode	BankA	BankB	MuteMode	SoloMode	Instr1
+
+Map	Select Button		Mode=BankA
+Map	Pad Switch Button		Mode=BankB
+Map	Mute Button		Mode=MuteMode
+Map	Solo Button		Mode=SoloMode
+Map	Filter Button		Mode=Instr1
+
+
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+
+Map	Loop Button		Shuffle
+Map	Accent Button		Edit Accent
+Map	Erase Button		Edit Flam
+
+
+Map	Pattern Previous Button		Previous 16 Remote Start Step				
+Map	Pattern Next Button		Next 16 Remote Start Step				
+
+
+
+Map	Bank A		Bank A
+Map	Bank B		Bank B
+Map	Bank C		Bank C
+Map	Bank D		Bank D
+
+Map	Pattern 1 Release		Select Drum 1					BankA
+Map	Pattern 2 Release		Select Drum 2					BankA
+Map	Pattern 3 Release		Select Drum 3					BankA
+Map	Pattern 4 Release		Select Drum 4					BankA
+Map	Pattern 5 Release		Select Drum 5					BankA
+Map	Pattern 6 Release		Select Drum 6					BankA
+Map	Pattern 7 Release		Select Drum 7					BankA
+Map	Pattern 8 Release		Select Drum 8					BankA
+Map	Pattern 9 Release		Select Drum 9					BankA
+Map	Pattern 10 Release		Select Drum 10					BankA
+// Map	Pattern 11		Select Drum 11
+// Map	Pattern 12		Select Drum 12
+// Map	Pattern 13		Select Drum 13
+// Map	Pattern 14		Select Drum 14
+// Map	Pattern 15		Select Drum 15
+// Map	Pattern 16		Select Drum 16
+
+Map	Pattern 1 Release		Drum 1 is playing					BankB
+Map	Pattern 2 Release		Drum 2 is playing					BankB
+Map	Pattern 3 Release		Drum 3 is playing					BankB
+Map	Pattern 4 Release		Drum 4 is playing					BankB
+Map	Pattern 5 Release		Drum 5 is playing					BankB
+Map	Pattern 6 Release		Drum 6 is playing					BankB
+Map	Pattern 7 Release		Drum 7 is playing					BankB
+Map	Pattern 8 Release		Drum 8 is playing					BankB
+Map	Pattern 9 Release		Drum 9 is playing					BankB
+Map	Pattern 10 Release		Drum 10 is playing					BankB
+
+
+Map	Track Select LED 1		Step 1 Playing		
+Map	Track Select LED 2		Step 2 Playing		
+Map	Track Select LED 3		Step 3 Playing		
+Map	Track Select LED 4		Step 4 Playing		
+Map	Track Select LED 5		Step 5 Playing		
+Map	Track Select LED 6		Step 6 Playing		
+Map	Track Select LED 7		Step 7 Playing		
+Map	Track Select LED 8		Step 8 Playing			
+
+
+Map	Pad 1		Pattern 1		
+Map	Pad 2		Pattern 2		
+Map	Pad 3		Pattern 3		
+Map	Pad 4		Pattern 4		
+Map	Pad 5		Pattern 5		
+Map	Pad 6		Pattern 6		
+Map	Pad 7		Pattern 7		
+Map	Pad 8		Pattern 8		
+		
+
+Map	Dial Click		0					Instr1
+Map	Divide Encoder		0					Instr1
+
+Map	Song		Pattern Enable					BankA
+Map	Song		Pattern Enable					BankB
+Map	Song		Pattern Enable					MuteMode
+Map	Song		Pattern Enable					SoloMode
+Map	Song		0					Instr1
+
+Map	Divide Encoder		Edit Steps					
+
+Map	Dial		Selected Drum					BankA
+Map	Dial		Selected Drum					BankB
+Map	Dial		Selected Drum					MuteMode
+Map	Dial		Selected Drum					SoloMode
+Map	Dial		0					Instr1
+
+Map	Sequencer Button 1 Release		Selected Drum Toggle Step 1					BankA
+Map	Sequencer Button 2 Release		Selected Drum Toggle Step 2					BankA
+Map	Sequencer Button 3 Release		Selected Drum Toggle Step 3					BankA
+Map	Sequencer Button 4 Release		Selected Drum Toggle Step 4					BankA
+Map	Sequencer Button 5 Release		Selected Drum Toggle Step 5					BankA
+Map	Sequencer Button 6 Release		Selected Drum Toggle Step 6					BankA
+Map	Sequencer Button 7 Release		Selected Drum Toggle Step 7					BankA
+Map	Sequencer Button 8 Release		Selected Drum Toggle Step 8					BankA
+Map	Sequencer Button 9 Release		Selected Drum Toggle Step 9					BankA
+Map	Sequencer Button 10 Release		Selected Drum Toggle Step 10					BankA
+Map	Sequencer Button 11 Release		Selected Drum Toggle Step 11					BankA
+Map	Sequencer Button 12 Release		Selected Drum Toggle Step 12					BankA
+Map	Sequencer Button 13 Release		Selected Drum Toggle Step 13					BankA
+Map	Sequencer Button 14 Release		Selected Drum Toggle Step 14					BankA
+Map	Sequencer Button 15 Release		Selected Drum Toggle Step 15					BankA
+Map	Sequencer Button 16 Release		Selected Drum Toggle Step 16					BankA
+
+Map	Sequencer Button 1 Release		Selected Drum Toggle Step 1					BankB
+Map	Sequencer Button 2 Release		Selected Drum Toggle Step 2					BankB
+Map	Sequencer Button 3 Release		Selected Drum Toggle Step 3					BankB
+Map	Sequencer Button 4 Release		Selected Drum Toggle Step 4					BankB
+Map	Sequencer Button 5 Release		Selected Drum Toggle Step 5					BankB
+Map	Sequencer Button 6 Release		Selected Drum Toggle Step 6					BankB
+Map	Sequencer Button 7 Release		Selected Drum Toggle Step 7					BankB
+Map	Sequencer Button 8 Release		Selected Drum Toggle Step 8					BankB
+Map	Sequencer Button 9 Release		Selected Drum Toggle Step 9					BankB
+Map	Sequencer Button 10 Release		Selected Drum Toggle Step 10					BankB
+Map	Sequencer Button 11 Release		Selected Drum Toggle Step 11					BankB
+Map	Sequencer Button 12 Release		Selected Drum Toggle Step 12					BankB
+Map	Sequencer Button 13 Release		Selected Drum Toggle Step 13					BankB
+Map	Sequencer Button 14 Release		Selected Drum Toggle Step 14					BankB
+Map	Sequencer Button 15 Release		Selected Drum Toggle Step 15					BankB
+Map	Sequencer Button 16 Release		Selected Drum Toggle Step 16					BankB
+
+Map	Sequencer Button 1 Release		Selected Drum Toggle Step 1					MuteMode
+Map	Sequencer Button 2 Release		Selected Drum Toggle Step 2					MuteMode
+Map	Sequencer Button 3 Release		Selected Drum Toggle Step 3					MuteMode
+Map	Sequencer Button 4 Release		Selected Drum Toggle Step 4					MuteMode
+Map	Sequencer Button 5 Release		Selected Drum Toggle Step 5					MuteMode
+Map	Sequencer Button 6 Release		Selected Drum Toggle Step 6					MuteMode
+Map	Sequencer Button 7 Release		Selected Drum Toggle Step 7					MuteMode
+Map	Sequencer Button 8 Release		Selected Drum Toggle Step 8					MuteMode
+Map	Sequencer Button 9 Release		Selected Drum Toggle Step 9					MuteMode
+Map	Sequencer Button 10 Release		Selected Drum Toggle Step 10					MuteMode
+Map	Sequencer Button 11 Release		Selected Drum Toggle Step 11					MuteMode
+Map	Sequencer Button 12 Release		Selected Drum Toggle Step 12					MuteMode
+Map	Sequencer Button 13 Release		Selected Drum Toggle Step 13					MuteMode
+Map	Sequencer Button 14 Release		Selected Drum Toggle Step 14					MuteMode
+Map	Sequencer Button 15 Release		Selected Drum Toggle Step 15					MuteMode
+Map	Sequencer Button 16 Release		Selected Drum Toggle Step 16					MuteMode
+
+Map	Sequencer Button 1 Release		Selected Drum Toggle Step 1					SoloMode
+Map	Sequencer Button 2 Release		Selected Drum Toggle Step 2					SoloMode
+Map	Sequencer Button 3 Release		Selected Drum Toggle Step 3					SoloMode
+Map	Sequencer Button 4 Release		Selected Drum Toggle Step 4					SoloMode
+Map	Sequencer Button 5 Release		Selected Drum Toggle Step 5					SoloMode
+Map	Sequencer Button 6 Release		Selected Drum Toggle Step 6					SoloMode
+Map	Sequencer Button 7 Release		Selected Drum Toggle Step 7					SoloMode
+Map	Sequencer Button 8 Release		Selected Drum Toggle Step 8					SoloMode
+Map	Sequencer Button 9 Release		Selected Drum Toggle Step 9					SoloMode
+Map	Sequencer Button 10 Release		Selected Drum Toggle Step 10					SoloMode
+Map	Sequencer Button 11 Release		Selected Drum Toggle Step 11					SoloMode
+Map	Sequencer Button 12 Release		Selected Drum Toggle Step 12					SoloMode
+Map	Sequencer Button 13 Release		Selected Drum Toggle Step 13					SoloMode
+Map	Sequencer Button 14 Release		Selected Drum Toggle Step 14					SoloMode
+Map	Sequencer Button 15 Release		Selected Drum Toggle Step 15					SoloMode
+Map	Sequencer Button 16 Release		Selected Drum Toggle Step 16					SoloMode
+
+// Map	Sequencer Button 1		0					Instr1
+// Map	Sequencer Button 2		0					Instr1
+// Map	Sequencer Button 3		0					Instr1
+// Map	Sequencer Button 4		0					Instr1
+// Map	Sequencer Button 5		0					Instr1
+// Map	Sequencer Button 6		0					Instr1
+// Map	Sequencer Button 7		0					Instr1
+// Map	Sequencer Button 8		0					Instr1
+// Map	Sequencer Button 9		0					Instr1
+// Map	Sequencer Button 10		0					Instr1
+// Map	Sequencer Button 11		0					Instr1
+// Map	Sequencer Button 12		0					Instr1
+// Map	Sequencer Button 13		0					Instr1
+// Map	Sequencer Button 14		0					Instr1
+// Map	Sequencer Button 15		0					Instr1
+// Map	Sequencer Button 16		0					Instr1
+
+
+//INSTRUMENT 1
+
+Map	Pattern 1		0					Instr1
+Map	Pattern 2		0					Instr1
+Map	Pattern 3		0					Instr1
+Map	Pattern 4		0					Instr1
+Map	Pattern 5		0					Instr1
+Map	Pattern 6		0					Instr1
+Map	Pattern 7		0					Instr1
+Map	Pattern 8		0					Instr1
+
+
+//MUTE MODE
+
+Map	Pattern 1 Release		Drum 1 Mute					MuteMode
+Map	Pattern 2 Release		Drum 2 Mute					MuteMode
+Map	Pattern 3 Release		Drum 3 Mute					MuteMode
+Map	Pattern 4 Release		Drum 4 Mute					MuteMode
+Map	Pattern 5 Release		Drum 5 Mute					MuteMode
+Map	Pattern 6 Release		Drum 6 Mute					MuteMode
+Map	Pattern 7 Release		Drum 7 Mute					MuteMode
+Map	Pattern 8 Release		Drum 8 Mute					MuteMode
+Map	Pattern 9 Release		Drum 9 Mute					MuteMode
+Map	Pattern 10 Release		Drum 10 Mute					MuteMode
+
+
+//SOLO MODE
+
+Map	Pattern 1 Release		Drum 1 Solo					SoloMode
+Map	Pattern 2 Release		Drum 2 Solo					SoloMode
+Map	Pattern 3 Release		Drum 3 Solo					SoloMode
+Map	Pattern 4 Release		Drum 4 Solo					SoloMode
+Map	Pattern 5 Release		Drum 5 Solo					SoloMode
+Map	Pattern 6 Release		Drum 6 Solo					SoloMode
+Map	Pattern 7 Release		Drum 7 Solo					SoloMode
+Map	Pattern 8 Release		Drum 8 Solo					SoloMode
+Map	Pattern 9 Release		Drum 9 Solo					SoloMode
+Map	Pattern 10 Release		Drum 10 Solo					SoloMode
+
+// Map	Pattern 1		Select Drum 1					SoloMode
+// Map	Pattern 2		Select Drum 2					SoloMode
+// Map	Pattern 3		Select Drum 3					SoloMode
+// Map	Pattern 4		Select Drum 4					SoloMode
+// Map	Pattern 5		Select Drum 5					SoloMode
+// Map	Pattern 6		Select Drum 6					SoloMode
+// Map	Pattern 7		Select Drum 7					SoloMode
+// Map	Pattern 8		Select Drum 8					SoloMode
+// Map	Pattern 9		Select Drum 9					SoloMode
+// Map	Pattern 10		Select Drum 10					SoloMode
+
+
+// MATRIX
+// ______________
+
+Scope	Propellerheads	Matrix Pattern Sequencer
+
+Map	Bank A		Bank A					
+Map	Bank B		Bank B					
+Map	Bank C		Bank C					
+Map	Bank D		Bank D					
+
+Map	Pattern 1		Pattern 1			
+Map	Pattern 2		Pattern 2			
+Map	Pattern 3		Pattern 3			
+Map	Pattern 4		Pattern 4			
+Map	Pattern 5		Pattern 5		
+Map	Pattern 6		Pattern 6		
+Map	Pattern 7		Pattern 7		
+Map	Pattern 8		Pattern 8		
+
+Map	Dial		Pattern Select
+Map	Song		Pattern Enable
+
+
+// THOR
+// ______________
+
+Scope	Propellerheads	Thor Polysonic Synthesizer
+
+Map	Dial		Step Sequencer Step Count
+Map	Dial Click		Step Sequencer Direction
+Map	Song		Step Sequencer Run
+Map	Divide Encoder		Step Sequencer Rate
+
+Map	Pattern 1		Pattern Step LED 1
+Map	Pattern 2		Pattern Step LED 2
+Map	Pattern 3		Pattern Step LED 3
+Map	Pattern 4		Pattern Step LED 4
+Map	Pattern 5		Pattern Step LED 5
+Map	Pattern 6		Pattern Step LED 6
+Map	Pattern 7		Pattern Step LED 7
+Map	Pattern 8		Pattern Step LED 8
+Map	Pattern 9		Pattern Step LED 9
+Map	Pattern 10		Pattern Step LED 10
+Map	Pattern 11		Pattern Step LED 11
+Map	Pattern 12		Pattern Step LED 12
+Map	Pattern 13		Pattern Step LED 13
+Map	Pattern 14		Pattern Step LED 14
+Map	Pattern 15		Pattern Step LED 15
+Map	Pattern 16		Pattern Step LED 16
+
+Map	Sequencer Button 1 Release		Pattern Step Gate 1
+Map	Sequencer Button 2 Release		Pattern Step Gate 2
+Map	Sequencer Button 3 Release		Pattern Step Gate 3
+Map	Sequencer Button 4 Release		Pattern Step Gate 4
+Map	Sequencer Button 5 Release		Pattern Step Gate 5
+Map	Sequencer Button 6 Release		Pattern Step Gate 6
+Map	Sequencer Button 7 Release		Pattern Step Gate 7
+Map	Sequencer Button 8 Release		Pattern Step Gate 8
+Map	Sequencer Button 9 Release		Pattern Step Gate 9
+Map	Sequencer Button 10 Release		Pattern Step Gate 10
+Map	Sequencer Button 11 Release		Pattern Step Gate 11
+Map	Sequencer Button 12 Release		Pattern Step Gate 12
+Map	Sequencer Button 13 Release		Pattern Step Gate 13
+Map	Sequencer Button 14 Release		Pattern Step Gate 14
+Map	Sequencer Button 15 Release		Pattern Step Gate 15
+Map	Sequencer Button 16 Release		Pattern Step Gate 16
+
+
+// RPG8
+// ______________
+
+Scope	Propellerheads	RPG-8 Monophonic Arpeggiator
+
+// Map	Encoder Drum 1 P1		Gate Length
+// Map	Encoder Drum 1 P2		Insert
+// Map	Encoder Drum 1 P3		Octave
+
+Map	Divide Encoder		Pattern Step Count
+
+Map	Filter Button		Hold
+Map	Loop Button		Shuffle
+
+Map	Pattern Next Button		Octave Shift Up
+Map	Pattern Previous Button		Octave Shift Down
+
+Map	Dial		Mode
+
+Map	Sequencer Button 1		Pattern Step 1
+Map	Sequencer Button 2		Pattern Step 2
+Map	Sequencer Button 3		Pattern Step 3
+Map	Sequencer Button 4		Pattern Step 4
+Map	Sequencer Button 5		Pattern Step 5
+Map	Sequencer Button 6		Pattern Step 6
+Map	Sequencer Button 7		Pattern Step 7
+Map	Sequencer Button 8		Pattern Step 8
+Map	Sequencer Button 9		Pattern Step 9
+Map	Sequencer Button 10		Pattern Step 10
+Map	Sequencer Button 11		Pattern Step 11
+Map	Sequencer Button 12		Pattern Step 12
+Map	Sequencer Button 13		Pattern Step 13
+Map	Sequencer Button 14		Pattern Step 14
+Map	Sequencer Button 15		Pattern Step 15
+Map	Sequencer Button 16		Pattern Step 16
+
+
+// DIRECTRE
+// ______________
+
+Scope	Peff	com.peff.Directre
+
+Map	Pad 1		Enable 1			
+Map	Pad 2		Enable 2			
+Map	Pad 3		Enable 3			
+Map	Pad 4		Enable 4			
+Map	Pad 5		Enable 5		
+Map	Pad 6		Enable 6		
+Map	Pad 7		Enable 7		
+Map	Pad 8		Enable 8	

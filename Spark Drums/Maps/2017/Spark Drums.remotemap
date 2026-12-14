@@ -1,0 +1,337 @@
+Propellerhead Remote Mapping File
+File Format Version	1.0.0
+Control Surface Manufacturer	Arturia
+Control Surface Model	Spark Drums
+Map Version	1.0.0
+
+Scope	Propellerheads	Redrum Drum Computer				
+Define Group	Mode	BankA	BankB			
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//REMOTE MODE						
+Map	Select Button		Mode=BankA			
+Map	Pad Switch Button		Mode=BankB			
+//VOLUME						
+Map	Volume Encoder		Master Level			
+//MODE						
+//Map	Select Button					
+//Map	Pad Switch Button   					
+//TOUCH PAD						
+//Map	Touchpad     					
+//Map	Touchpad X					
+//Map	Touchpad Y					
+//DRUM 1						
+Map	Encoder Drum 1 P1		Drum 1 Level			BankA
+Map	Encoder Drum 1 P2		Drum 1 Length			BankA
+Map	Encoder Drum 1 P3		Drum 1 Pitch			BankA
+Map	Encoder Drum 1 P1		Drum 9 Level			BankB
+Map	Encoder Drum 1 P2		Drum 9 Length			BankB
+Map	Encoder Drum 1 P3		Drum 9 Pitch			BankB
+//DRUM 2						
+Map	Encoder Drum 2 P1		Drum 2 Level			BankA
+Map	Encoder Drum 2 P2		Drum 2 Length			BankA
+Map	Encoder Drum 2 P3		Drum 2 Pitch			BankA
+Map	Encoder Drum 2 P1		Drum 10 Level			BankB
+Map	Encoder Drum 2 P2		Drum 10 Length			BankB
+Map	Encoder Drum 2 P3		Drum 10 Pitch			BankB
+//DRUM 3						
+Map	Encoder Drum 3 P1		Drum 3 Level			BankA
+Map	Encoder Drum 3 P2		Drum 3 Length			BankA
+Map	Encoder Drum 3 P3		Drum 3 Pitch			BankA
+//DRUM 4						
+Map	Encoder Drum 4 P1		Drum 4 Level			BankA
+Map	Encoder Drum 4 P2		Drum 4 Length			BankA
+Map	Encoder Drum 4 P3		Drum 4 Pitch			BankA
+//DRUM 5						
+Map	Encoder Drum 5 P1		Drum 5 Level			BankA
+Map	Encoder Drum 5 P2		Drum 5 Length			BankA
+Map	Encoder Drum 5 P3		Drum 5 Pitch			BankA
+//DRUM 6						
+Map	Encoder Drum 6 P1		Drum 6 Level			BankA
+Map	Encoder Drum 6 P2		Drum 6 Length			BankA
+Map	Encoder Drum 6 P3		Drum 6 Pitch			BankA
+//DRUM 7						
+Map	Encoder Drum 7 P1		Drum 7 Level			BankA
+Map	Encoder Drum 7 P2		Drum 7 Length			BankA
+Map	Encoder Drum 7 P3		Drum 7 Pitch			BankA
+//DRUM 8						
+Map	Encoder Drum 8 P1		Drum 8 Level			BankA
+Map	Encoder Drum 8 P2		Drum 8 Length			BankA
+Map	Encoder Drum 8 P3		Drum 8 Pitch			BankA
+//						
+
+Scope	Propellerheads	Kong Drum Designer				
+Define Group	PadMode	PadToggleOff	PadToggleOn			
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//REMOTE MODE						
+Map	Pad Switch Button		PadMode=PadToggleOn			PadToggleOff
+Map	Pad Switch Button		PadMode=PadToggleOff			PadToggleOn
+//VOLUME						
+Map	Volume Encoder		Master Level			
+//MODE						
+//Map	Select Button					
+//Map	Pad Switch Button   					
+//TOUCH PAD						
+//Map	Touchpad     					
+//Map	Touchpad X					
+//Map	Touchpad Y					
+//DRUM 1						
+//Map	Encoder Drum 1 P1					
+//Map	Encoder Drum 1 P2					
+//Map	Encoder Drum 1 P3					
+//DRUM 2						
+//Map	Encoder Drum 2 P1					
+//Map	Encoder Drum 2 P2					
+//Map	Encoder Drum 2 P3					
+//DRUM 3						
+//Map	Encoder Drum 3 P1					
+//Map	Encoder Drum 3 P2					
+//Map	Encoder Drum 3 P3					
+//DRUM 4						
+//Map	Encoder Drum 4 P1					
+//Map	Encoder Drum 4 P2					
+//Map	Encoder Drum 4 P3					
+//DRUM 5						
+//Map	Encoder Drum 5 P1					
+//Map	Encoder Drum 5 P2					
+//Map	Encoder Drum 5 P3					
+//DRUM 6						
+//Map	Encoder Drum 6 P1					
+//Map	Encoder Drum 6 P2					
+//Map	Encoder Drum 6 P3					
+//DRUM 7						
+//Map	Encoder Drum 7 P1					
+//Map	Encoder Drum 7 P2					
+//Map	Encoder Drum 7 P3					
+//DRUM 8						
+//Map	Encoder Drum 8 P1					
+//Map	Encoder Drum 8 P2					
+//Map	Encoder Drum 8 P3					
+//						
+
+Scope	Quadelectra Audioworx	com.quadelectra.JackBox707				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//VOLUME						
+Map	Volume Encoder		Volume			
+//MODE						
+//Map	Select Button					
+//Map	Pad Switch Button   					
+//MUTE SOLO						
+//Map	Mute Button  					
+//Map	Solo Button  					
+//TOUCH PAD						
+//Map	Touchpad     					
+//Map	Touchpad X					
+//Map	Touchpad Y					
+//DRUM 1						
+Map	Encoder Drum 1 P1		BD Level			
+//Map	Encoder Drum 1 P2					
+//Map	Encoder Drum 1 P3					
+//DRUM 2						
+Map	Encoder Drum 2 P1		SD Level			
+//Map	Encoder Drum 2 P2					
+//Map	Encoder Drum 2 P3					
+//DRUM 3						
+Map	Encoder Drum 3 P1		LT Level			
+//Map	Encoder Drum 3 P2					
+//Map	Encoder Drum 3 P3					
+//DRUM 4						
+Map	Encoder Drum 4 P1		MT Level			
+//Map	Encoder Drum 4 P2					
+//Map	Encoder Drum 4 P3					
+//DRUM 5						
+Map	Encoder Drum 5 P1		HT Level			
+//Map	Encoder Drum 5 P2					
+//Map	Encoder Drum 5 P3					
+//DRUM 6						
+Map	Encoder Drum 6 P1		RIM / COW Level			
+Map	Encoder Drum 6 P2		HCLAP / TAMB Level			
+//Map	Encoder Drum 6 P3					
+//DRUM 7						
+Map	Encoder Drum 7 P1		HH Level			
+//Map	Encoder Drum 7 P2					
+//Map	Encoder Drum 7 P3					
+//DRUM 8						
+Map	Encoder Drum 8 P1		RIDE Level			
+Map	Encoder Drum 8 P2		CRASH Level			
+//Map	Encoder Drum 8 P3					
+//						
+
+Scope	Quadelectra Audioworx	com.quadelectra.JackBox727				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//VOLUME						
+Map	Volume Encoder		Main Volume			
+//MODE						
+//Map	Select Button					
+//Map	Pad Switch Button   					
+//TOUCH PAD						
+//Map	Touchpad     					
+//Map	Touchpad X					
+//Map	Touchpad Y					
+//DRUM 1						
+Map	Encoder Drum 1 P1		BG Level			
+//Map	Encoder Drum 1 P2					
+//Map	Encoder Drum 1 P3					
+//DRUM 2						
+Map	Encoder Drum 2 P1		HCG Level			
+//Map	Encoder Drum 2 P2					
+//Map	Encoder Drum 2 P3					
+//DRUM 3						
+Map	Encoder Drum 3 P1		LCG Level			
+//Map	Encoder Drum 3 P2					
+//Map	Encoder Drum 3 P3					
+//DRUM 4						
+Map	Encoder Drum 4 P1		LTIMB Level			
+Map	Encoder Drum 4 P2		HTIMB Level			
+//Map	Encoder Drum 4 P3					
+//DRUM 5						
+Map	Encoder Drum 5 P1		AG Level			
+//Map	Encoder Drum 5 P2					
+//Map	Encoder Drum 5 P3					
+//DRUM 6						
+Map	Encoder Drum 6 P1		CS / MC Level			
+//Map	Encoder Drum 6 P2					
+//Map	Encoder Drum 6 P3					
+//DRUM 7						
+Map	Encoder Drum 7 P1		WHIS Level			
+//Map	Encoder Drum 7 P2					
+//Map	Encoder Drum 7 P3					
+//DRUM 8						
+Map	Encoder Drum 8 P1		QJDA Level			
+Map	Encoder Drum 8 P2		CHME Level			
+//Map	Encoder Drum 8 P3					
+//						
+
+Scope	Quadelectra Audioworx	com.quadelectra.Jackbox808				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//VOLUME						
+Map	Volume Encoder		Volume			
+//MODE						
+//Map	Select Button					
+//Map	Pad Switch Button   					
+//TOUCH PAD						
+//Map	Touchpad     					
+//Map	Touchpad X					
+//Map	Touchpad Y					
+//DRUM 1						
+Map	Encoder Drum 1 P1		BD Level			
+Map	Encoder Drum 1 P2		BD Tune			
+Map	Encoder Drum 1 P3		BD Decay			
+//DRUM 2						
+Map	Encoder Drum 2 P1		SD Level			
+Map	Encoder Drum 2 P2		SD Tune			
+Map	Encoder Drum 2 P3		SD Snappy			
+//DRUM 3						
+Map	Encoder Drum 3 P1		LT / LC Level			
+Map	Encoder Drum 3 P2		LT / LC Tune			
+Map	Encoder Drum 3 P3		LT / LC Switch			
+//DRUM 4						
+Map	Encoder Drum 4 P1		MT/ MC Level			
+Map	Encoder Drum 4 P2		MT / MC Tune			
+Map	Encoder Drum 4 P3		MT / MC Switch			
+//DRUM 5						
+Map	Encoder Drum 5 P1		HT / HC Level			
+Map	Encoder Drum 5 P2		HT / HC Tune			
+Map	Encoder Drum 5 P3		HT / HC Switch			
+//DRUM 6						
+Map	Encoder Drum 6 P1		RS / CL Level			
+Map	Encoder Drum 6 P2		CP / MA Level			
+Map	Encoder Drum 6 P3		CB Level			
+//DRUM 7						
+Map	Encoder Drum 7 P1		OH Level			
+Map	Encoder Drum 7 P2		CH Level			
+Map	Encoder Drum 7 P3		OH Decay			
+//DRUM 8						
+Map	Encoder Drum 8 P1		CY Level			
+Map	Encoder Drum 8 P2		CY Tune			
+Map	Encoder Drum 8 P3		CY Decay			
+//						
+
+Scope	Quadelectra Audioworx	com.quadelectra.Jackbox909				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//VOLUME						
+Map	Volume Encoder		Volume			
+//MODE						
+//Map	Select Button					
+//Map	Pad Switch Button   					
+//TOUCH PAD						
+//Map	Touchpad     					
+//Map	Touchpad X					
+//Map	Touchpad Y					
+//DRUM 1						
+Map	Encoder Drum 1 P1		Bassdrum Tune			
+Map	Encoder Drum 1 P2		Bassdrum Attack			
+Map	Encoder Drum 1 P3		Bassdrum Decay			
+//DRUM 2						
+Map	Encoder Drum 2 P1		Snare Tune			
+Map	Encoder Drum 2 P2		Snare Tone			
+Map	Encoder Drum 2 P3		Snare Snappy			
+//DRUM 3						
+Map	Encoder Drum 3 P1		Low Tom Level			
+Map	Encoder Drum 3 P2		Low Tom Tune			
+Map	Encoder Drum 3 P3		Low Tom Decay			
+//DRUM 4						
+Map	Encoder Drum 4 P1		Mid Tom Level			
+Map	Encoder Drum 4 P2		Mid Tom Tune			
+Map	Encoder Drum 4 P3		Mid Tom Decay			
+//DRUM 5						
+Map	Encoder Drum 5 P1		Hi Tom Level			
+Map	Encoder Drum 5 P2		Hi Tom Tune			
+Map	Encoder Drum 5 P3		Hi Tom Decay			
+//DRUM 6						
+Map	Encoder Drum 6 P1		Rimshot Level			
+Map	Encoder Drum 6 P2		Handclap Level			
+Map	Encoder Drum 6 P3		Crash Cymbal Level			
+//DRUM 7						
+Map	Encoder Drum 7 P1		Encoder Drum 7 P1			
+Map	Encoder Drum 7 P2		Encoder Drum 7 P2			
+Map	Encoder Drum 7 P3		Encoder Drum 7 P3			
+//DRUM 8						
+Map	Encoder Drum 8 P1		Ride Cymbal Level			
+Map	Encoder Drum 8 P2		Crash Cymbal Tune			
+Map	Encoder Drum 8 P3		Ride Cymbal Tune			
+//						
+
+Scope	Quadelectra Audioworx	com.quadelectra.JackBoxRZi				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//VOLUME						
+Map	Volume Encoder		Main Volume			
+//MODE						
+//Map	Select Button					
+//Map	Pad Switch Button   					
+//TOUCH PAD						
+//Map	Touchpad     					
+//Map	Touchpad X					
+//Map	Touchpad Y					
+//DRUM 1						
+Map	Encoder Drum 1 P1		BD Level			
+//Map	Encoder Drum 1 P2					
+//Map	Encoder Drum 1 P3					
+//DRUM 2						
+Map	Encoder Drum 2 P1		RIM / SD Level			
+//Map	Encoder Drum 2 P2					
+//Map	Encoder Drum 2 P3					
+//DRUM 3						
+Map	Encoder Drum 3 P1		TOM1 Level			
+Map	Encoder Drum 3 P2		TOM2 Level			
+Map	Encoder Drum 3 P3		TOM3 Level			
+//DRUM 4						
+Map	Encoder Drum 4 P1		SAMPLE 1-2 Level			
+//Map	Encoder Drum 4 P2					
+//Map	Encoder Drum 4 P3					
+//DRUM 5						
+Map	Encoder Drum 5 P1		SAMPLE 3-4 Level			
+//Map	Encoder Drum 5 P2					
+//Map	Encoder Drum 5 P3					
+//DRUM 6						
+Map	Encoder Drum 6 P1		CLAPS / RIDE Level			
+//Map	Encoder Drum 6 P2					
+//Map	Encoder Drum 6 P3					
+//DRUM 7						
+Map	Encoder Drum 7 P1		CLOSED HH / OPEN HH Level			
+//Map	Encoder Drum 7 P2					
+//Map	Encoder Drum 7 P3					
+//DRUM 8						
+Map	Encoder Drum 8 P1		COWBELL / CRASH Level			
+//Map	Encoder Drum 8 P2					
+//Map	Encoder Drum 8 P3					
+//						

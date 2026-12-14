@@ -1,0 +1,44 @@
+Propellerhead Remote Mapping File
+File Format Version	1.0.0
+Control Surface Manufacturer	Arturia
+Control Surface Model	Spark Pads
+Map Version	1.0.0
+
+
+Scope	Propellerheads	Combinator		
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+
+Map	Pad 1		Button 1			
+Map	Pad 2		Button 2			
+Map	Pad 3		Button 3			
+Map	Pad 4		Button 4			
+Map	Pad 5		Button 5			
+Map	Pad 6		Button 6			
+Map	Pad 7		Button 7			
+Map	Pad 8		Button 8			
+
+
+Scope	Peff	com.peff.Directre
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+
+Map	Pad 1		Enable 1			
+Map	Pad 2		Enable 2			
+Map	Pad 3		Enable 3			
+Map	Pad 4		Enable 4			
+Map	Pad 5		Enable 5			
+Map	Pad 6		Enable 6			
+Map	Pad 7		Enable 7			
+Map	Pad 8		Enable 8			
+
+
+Scope	Propellerheads	Redrum Drum Computer				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+
+Map	Pad 1		Drum 1 Mute			
+Map	Pad 2		Drum 2 Mute			
+Map	Pad 3		Drum 3 Mute			
+Map	Pad 4		Drum 6 Mute			
+Map	Pad 5		Drum 7 Mute			
+Map	Pad 6		Drum 5 Mute			
+Map	Pad 7		Drum 8 Mute			
+Map	Pad 8		Drum 10 Mute			

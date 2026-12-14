@@ -1,0 +1,45 @@
+Propellerhead Remote Mapping File
+File Format Version	1.0.0
+Control Surface Manufacturer	Arturia
+Control Surface Model	Spark Instrument
+Map Version	1.0.0
+
+
+Scope	Propellerheads	Master Keyboard				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//PERFORMANCE						
+Map	Touchpad Y		Mod Wheel			
+//						
+
+Scope	Propellerheads	Thor Polysonic Synthesizer				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//TRANSPORT						
+Map	Cutoff		Filter 1 Freq			
+Map	Resonance		Filter 1 Res			
+Map	Aux 1		Filter 1 Env Amount			
+Map	Aux 2		Filter Env Decay			
+Map	Panning		Filter 1 Kbd			
+Map	Volume		Amp Env Decay			
+//						
+
+Scope	Propellerheads	SubTractor Analog Synthesizer				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//TRANSPORT						
+Map	Cutoff		Filter Freq			
+Map	Resonance		Filter Res			
+Map	Aux 1		Filter Env Amount			
+Map	Aux 2		Filter Env Decay			
+Map	Panning		Filter Kbd Track			
+Map	Volume		Amp Env Decay			
+//						
+
+Scope	AudioRealism	se.audiorealism.abl3				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//TRANSPORT						
+Map	Cutoff		Cutoff			
+Map	Resonance		Resonance			
+Map	Aux 1		Envmod			
+Map	Aux 2		Decay			
+Map	Panning		Accent			
+Map	Volume		Volume			
+//						

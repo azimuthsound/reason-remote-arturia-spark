@@ -1,0 +1,21 @@
+version={1,0,0}
+
+function remote_supported_control_surfaces()
+	local surfaces =
+		{
+			{
+				manufacturer="Arturia",
+				model="Spark Drums",
+				source="Spark Drums.lua",
+				picture="Spark Drums.png",
+				in_ports={
+					{description="Input"}
+					},
+				out_ports={
+					{description="Output"}
+					},
+				setup_info_text="Press simultaneously buttons 'Filter'+'Slicer'+'Roller' to toggle controller modes."
+			},
+		}
+	return surfaces
+end

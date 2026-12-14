@@ -1,0 +1,37 @@
+Propellerhead Remote Mapping File
+File Format Version	1.0.0
+Control Surface Manufacturer	Arturia
+Control Surface Model	Spark Drum 5
+Map Version	1.0.0
+
+
+Scope	Propellerheads	Combinator				
+Define Group	Mode	Drum1	Drum2	Drum3	Drum4	Drum5	Drum6	Drum7	Drum8
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+
+Map	Pad 1		Mode=Drum1			
+Map	Pad 2		Mode=Drum2			
+Map	Pad 3		Mode=Drum3			
+Map	Pad 4		Mode=Drum4	
+Map	Pad 5		Mode=Drum5			
+Map	Pad 6		Mode=Drum6			
+Map	Pad 7		Mode=Drum7			
+Map	Pad 8		Mode=Drum8			
+
+Map	Slicer Button		Select Previous Patch			Drum5
+Map	Roller Button		Select Next Patch			Drum5
+
+Map	Encoder Drum 5 P1		Rotary 1			
+Map	Encoder Drum 5 P2		Rotary 2			
+Map	Encoder Drum 5 P3		Rotary 3			
+
+Map	Track Select LED 5		Note On Indicator			
+
+
+Scope	Propellerheads	Redrum Drum Computer				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+
+Map	Encoder Drum 5 P1		Drum 5 Pitch			
+Map	Encoder Drum 5 P2		Drum 5 Length			
+Map	Track Select LED 5		Drum 5 is Playing			
+

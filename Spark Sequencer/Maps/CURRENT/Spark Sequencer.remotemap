@@ -1,0 +1,669 @@
+Propellerhead Remote Mapping File
+File Format Version	1.0.0
+Control Surface Manufacturer	Arturia
+Control Surface Model	Spark Sequencer
+Map Version	1.0.0
+
+Scope	Propellerheads	Reason Document				
+Define Group	PadMode	PadToggleOff	PadToggleOn			
+Define Group	SelectState	SelectOff	SelectOn			
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//TRANSPORT						
+Map	Record Button		Record			
+Map	Record Button		Record			SelectOn
+Map	Stop Button		Stop			SelectOff
+Map	Stop Button		Stop			SelectOn
+//Map	Stop Release		Goto Left Locator			SelectOff
+//Map	Stop Release		Return To Zero			SelectOn
+Map	PausePlay Button		Play			SelectOff
+Map	PausePlay Button		Play			SelectOn
+//Map	Loop Button  					SelectOff
+//TEMPO						
+Map	Tap		Reset Automation Override			
+//Map	Tempo Encoder					
+//Map	Shuffle Encoder					
+//MODE						
+Map	Select Button		SelectState=SelectOn			
+//Map	Pad Switch Button   					
+//MUTE SOLO						
+//Map	Mute Button  					
+//Map	Solo Button  					
+//TOUCH PAD						
+//Map	Touchpad     					
+//Map	Touchpad X					
+//Map	Touchpad Y					
+//Map	Filter Button					
+//Map	Slicer Button					
+//Map	Roller Button					
+//DIAL						
+//Map	Dial      					
+//Map	Dial Click   					
+//PROGRAMMING						
+//Map	Accent Button  					
+//Map	Erase Button 					
+//Map	Pattern Previous Button					
+//Map	Pattern Next Button 					
+//Map	Divide Encoder					
+//Map	Move Encoder 					
+//Map	Move Click   					
+//PATTERN LED						
+//Map	Pattern LED 1					
+//Map	Pattern LED 2					
+//Map	Pattern LED 3					
+//Map	Pattern LED 4					
+//SEQUENCER BUTTONS						
+//Map	Sequencer Button 1					
+//Map	Sequencer Button 2					
+//Map	Sequencer Button 3					
+//Map	Sequencer Button 4					
+//Map	Sequencer Button 5					
+//Map	Sequencer Button 6					
+//Map	Sequencer Button 7					
+//Map	Sequencer Button 8					
+//Map	Sequencer Button 9					
+//Map	Sequencer Button 10					
+//Map	Sequencer Button 11					
+//Map	Sequencer Button 12					
+//Map	Sequencer Button 13					
+//Map	Sequencer Button 14					
+//Map	Sequencer Button 15					
+//Map	Sequencer Button 16 					
+//BANK						
+//Map	Song					
+//Map	Bank A					
+//Map	Bank B					
+//Map	Bank C					
+//Map	Bank D					
+//PATTERN						
+//Map	Pattern 1					
+//Map	Pattern 2					
+//Map	Pattern 3					
+//Map	Pattern 4					
+//Map	Pattern 5					
+//Map	Pattern 6					
+//Map	Pattern 7					
+//Map	Pattern 8					
+//Map	Pattern 9					
+//Map	Pattern 10					
+//Map	Pattern 11					
+//Map	Pattern 12					
+//Map	Pattern 13					
+//Map	Pattern 14					
+//Map	Pattern 15					
+//Map	Pattern 16					
+///PADS						
+//Map	Pad 1					
+//Map	Pad 2					
+//Map	Pad 3					
+//Map	Pad 4					
+//Map	Pad 5					
+//Map	Pad 6					
+//Map	Pad 7					
+//Map	Pad 8					
+//Map	Pad 1 Light					
+//Map	Pad 2 Light					
+//Map	Pad 3 Light					
+//Map	Pad 4 Light					
+//Map	Pad 5 Light					
+//Map	Pad 6 Light					
+//Map	Pad 7 Light					
+//Map	Pad 8 Light					
+//TRACK SELECT						
+//Map	Track Select LED 1					
+//Map	Track Select LED 2					
+//Map	Track Select LED 3					
+//Map	Track Select LED 4					
+//Map	Track Select LED 5					
+//Map	Track Select LED 6					
+//Map	Track Select LED 7					
+//Map	Track Select LED 8					
+//						
+
+Scope	Propellerheads	Redrum Drum Computer				
+Define Group	Mode	BankA	BankB	MuteMode	SoloMode	Instr1
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//REMOTE MODE						
+Map	Select Button		Mode=BankA			
+Map	Pad Switch Button		Mode=BankB			
+Map	Mute Button		Mode=MuteMode			
+Map	Solo Button		Mode=SoloMode			
+Map	Filter Button		Mode=Instr1			
+//TRANSPORT						
+//Map	Record Button					
+//Map	Stop Button  					
+//Map	Stop Release 					
+//Map	PausePlay Button    					
+Map	Loop Button		Shuffle			
+//TEMPO						
+//Map	Tap					
+//Map	Tempo Encoder					
+//Map	Shuffle Encoder					
+//MODE						
+//Map	Select Button					
+//Map	Pad Switch Button   					
+//MUTE SOLO						
+//Map	Mute Button  					
+//Map	Solo Button  					
+//TOUCH PAD						
+//Map	Touchpad     					
+//Map	Touchpad X					
+//Map	Touchpad Y					
+//Map	Filter Button					
+//Map	Slicer Button					
+//Map	Roller Button					
+//DIAL						
+Map	Dial		Selected Drum			BankA
+Map	Dial		Selected Drum			BankB
+Map	Dial		Selected Drum			MuteMode
+Map	Dial		Selected Drum			SoloMode
+Map	Dial		0			Instr1
+Map	Dial Click		0			Instr1
+//PROGRAMMING						
+Map	Accent Button		Edit Accent			
+Map	Erase Button		Edit Flam			
+Map	Pattern Previous Button		Previous 16 Remote Start Step			
+Map	Pattern Next Button		Next 16 Remote Start Step			
+Map	Divide Encoder		Edit Steps			
+Map	Divide Encoder		0			Instr1
+//Map	Move Encoder 					
+//Map	Move Click   					
+//PATTERN LED						
+//Map	Pattern LED 1					
+//Map	Pattern LED 2					
+//Map	Pattern LED 3					
+//Map	Pattern LED 4					
+//SEQUENCER						
+//Map	Sequencer Button 1					
+//Map	Sequencer Button 2					
+//Map	Sequencer Button 3					
+//Map	Sequencer Button 4					
+//Map	Sequencer Button 5					
+//Map	Sequencer Button 6					
+//Map	Sequencer Button 7					
+//Map	Sequencer Button 8					
+//Map	Sequencer Button 9					
+//Map	Sequencer Button 10					
+//Map	Sequencer Button 11					
+//Map	Sequencer Button 12					
+//Map	Sequencer Button 13					
+//Map	Sequencer Button 14					
+//Map	Sequencer Button 15					
+//Map	Sequencer Button 16 					
+//SEQUENCER RELEASE								
+Map	Sequencer Button Release 1		Selected Drum Toggle Step 1
+Map	Sequencer Button Release 2		Selected Drum Toggle Step 2
+Map	Sequencer Button Release 3		Selected Drum Toggle Step 3
+Map	Sequencer Button Release 4		Selected Drum Toggle Step 4
+Map	Sequencer Button Release 5		Selected Drum Toggle Step 5
+Map	Sequencer Button Release 6		Selected Drum Toggle Step 6
+Map	Sequencer Button Release 7		Selected Drum Toggle Step 7
+Map	Sequencer Button Release 8		Selected Drum Toggle Step 8
+Map	Sequencer Button Release 9		Selected Drum Toggle Step 9
+Map	Sequencer Button Release 10		Selected Drum Toggle Step 10
+Map	Sequencer Button Release 11		Selected Drum Toggle Step 11
+Map	Sequencer Button Release 12		Selected Drum Toggle Step 12
+Map	Sequencer Button Release 13		Selected Drum Toggle Step 13
+Map	Sequencer Button Release 14		Selected Drum Toggle Step 14
+Map	Sequencer Button Release 15		Selected Drum Toggle Step 15
+Map	Sequencer Button Release 16		Selected Drum Toggle Step 16
+//SEQUENCER LIGHT			
+Map	Sequencer Button Light 1		Selected Drum Step Out 1
+Map	Sequencer Button Light 2		Selected Drum Step Out 2
+Map	Sequencer Button Light 3		Selected Drum Step Out 3
+Map	Sequencer Button Light 4		Selected Drum Step Out 4
+Map	Sequencer Button Light 5		Selected Drum Step Out 5
+Map	Sequencer Button Light 6		Selected Drum Step Out 6
+Map	Sequencer Button Light 7		Selected Drum Step Out 7
+Map	Sequencer Button Light 8		Selected Drum Step Out 8
+Map	Sequencer Button Light 9		Selected Drum Step Out 9
+Map	Sequencer Button Light 10		Selected Drum Step Out 10
+Map	Sequencer Button Light 11		Selected Drum Step Out 11
+Map	Sequencer Button Light 12		Selected Drum Step Out 12
+Map	Sequencer Button Light 13		Selected Drum Step Out 13
+Map	Sequencer Button Light 14		Selected Drum Step Out 14
+Map	Sequencer Button Light 15		Selected Drum Step Out 15
+Map	Sequencer Button Light 16		Selected Drum Step Out 16									
+//BANK						
+Map	Song		Pattern Enable			BankA
+Map	Song		Pattern Enable			BankB
+Map	Song		Pattern Enable			MuteMode
+Map	Song		Pattern Enable			SoloMode
+Map	Song		0			Instr1
+Map	Bank A		Bank A			
+Map	Bank B		Bank B			
+Map	Bank C		Bank C			
+Map	Bank D		Bank D			
+//PATTERN						
+Map	Pattern 1		0			Instr1
+Map	Pattern 2		0			Instr1
+Map	Pattern 3		0			Instr1
+Map	Pattern 4		0			Instr1
+Map	Pattern 5		0			Instr1
+Map	Pattern 6		0			Instr1
+Map	Pattern 7		0			Instr1
+Map	Pattern 8		0			Instr1
+//Map	Pattern 9					
+//Map	Pattern 10					
+//Map	Pattern 11					
+//Map	Pattern 12					
+//Map	Pattern 13					
+//Map	Pattern 14					
+//Map	Pattern 15					
+//Map	Pattern 16					
+//PATTERN RELEASE						
+Map	Pattern 1 Release		Select Drum 1			BankA
+Map	Pattern 2 Release		Select Drum 2			BankA
+Map	Pattern 3 Release		Select Drum 3			BankA
+Map	Pattern 4 Release		Select Drum 4			BankA
+Map	Pattern 5 Release		Select Drum 5			BankA
+Map	Pattern 6 Release		Select Drum 6			BankA
+Map	Pattern 7 Release		Select Drum 7			BankA
+Map	Pattern 8 Release		Select Drum 8			BankA
+Map	Pattern 9 Release		Select Drum 9			BankA
+Map	Pattern 10 Release		Select Drum 10			BankA
+//Map	Pattern 11 Release					
+//Map	Pattern 12 Release					
+//Map	Pattern 13 Release					
+//Map	Pattern 14 Release					
+//Map	Pattern 15 Release					
+//Map	Pattern 16 Release					
+Map	Pattern 1 Release		Drum 1 is playing			BankB
+Map	Pattern 2 Release		Drum 2 is playing			BankB
+Map	Pattern 3 Release		Drum 3 is playing			BankB
+Map	Pattern 4 Release		Drum 4 is playing			BankB
+Map	Pattern 5 Release		Drum 5 is playing			BankB
+Map	Pattern 6 Release		Drum 6 is playing			BankB
+Map	Pattern 7 Release		Drum 7 is playing			BankB
+Map	Pattern 8 Release		Drum 8 is playing			BankB
+Map	Pattern 9 Release		Drum 9 is playing			BankB
+Map	Pattern 10 Release		Drum 10 is playing			BankB
+Map	Pattern 1 Release		Drum 1 Mute			MuteMode
+Map	Pattern 2 Release		Drum 2 Mute			MuteMode
+Map	Pattern 3 Release		Drum 3 Mute			MuteMode
+Map	Pattern 4 Release		Drum 4 Mute			MuteMode
+Map	Pattern 5 Release		Drum 5 Mute			MuteMode
+Map	Pattern 6 Release		Drum 6 Mute			MuteMode
+Map	Pattern 7 Release		Drum 7 Mute			MuteMode
+Map	Pattern 8 Release		Drum 8 Mute			MuteMode
+Map	Pattern 9 Release		Drum 9 Mute			MuteMode
+Map	Pattern 10 Release		Drum 10 Mute			MuteMode
+Map	Pattern 1 Release		Drum 1 Solo			SoloMode
+Map	Pattern 2 Release		Drum 2 Solo			SoloMode
+Map	Pattern 3 Release		Drum 3 Solo			SoloMode
+Map	Pattern 4 Release		Drum 4 Solo			SoloMode
+Map	Pattern 5 Release		Drum 5 Solo			SoloMode
+Map	Pattern 6 Release		Drum 6 Solo			SoloMode
+Map	Pattern 7 Release		Drum 7 Solo			SoloMode
+Map	Pattern 8 Release		Drum 8 Solo			SoloMode
+Map	Pattern 9 Release		Drum 9 Solo			SoloMode
+Map	Pattern 10 Release		Drum 10 Solo			SoloMode
+///PADS						
+Map	Pad 1		Pattern 1			
+Map	Pad 2		Pattern 2			
+Map	Pad 3		Pattern 3			
+Map	Pad 4		Pattern 4			
+Map	Pad 5		Pattern 5			
+Map	Pad 6		Pattern 6			
+Map	Pad 7		Pattern 7			
+Map	Pad 8		Pattern 8			
+//Map	Pad 1 Light					
+//Map	Pad 2 Light					
+//Map	Pad 3 Light					
+//Map	Pad 4 Light					
+//Map	Pad 5 Light					
+//Map	Pad 6 Light					
+//Map	Pad 7 Light					
+//Map	Pad 8 Light					
+//TRACK SELECT						
+// Map	Track Select LED 1		Step 1 Playing			
+// Map	Track Select LED 2		Step 2 Playing			
+// Map	Track Select LED 3		Step 3 Playing			
+// Map	Track Select LED 4		Step 4 Playing			
+// Map	Track Select LED 5		Step 5 Playing			
+// Map	Track Select LED 6		Step 6 Playing			
+// Map	Track Select LED 7		Step 7 Playing			
+// Map	Track Select LED 8		Step 8 Playing			
+//						
+
+Scope	Propellerheads	Matrix Pattern Sequencer				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//TRANSPORT						
+//Map	Record Button					
+//Map	Stop Button  					
+//Map	Stop Release 					
+//Map	PausePlay Button    					
+//Map	Loop Button  					
+//TEMPO						
+//Map	Tap					
+//Map	Tempo Encoder					
+//Map	Shuffle Encoder					
+//MODE						
+//Map	Select Button					
+//Map	Pad Switch Button   					
+//MUTE SOLO						
+//Map	Mute Button  					
+//Map	Solo Button  					
+//TOUCH PAD						
+//Map	Touchpad     					
+//Map	Touchpad X					
+//Map	Touchpad Y					
+//Map	Filter Button					
+//Map	Slicer Button					
+//Map	Roller Button					
+//DIAL						
+Map	Dial		Pattern Select			
+//Map	Dial Click   					
+//PROGRAMMING						
+//Map	Accent Button  					
+//Map	Erase Button 					
+//Map	Pattern Previous Button					
+//Map	Pattern Next Button 					
+//Map	Divide Encoder					
+//Map	Move Encoder 					
+//Map	Move Click   					
+//PATTERN LED						
+//Map	Pattern LED 1					
+//Map	Pattern LED 2					
+//Map	Pattern LED 3					
+//Map	Pattern LED 4					
+//SEQUENCER BUTTONS						
+//Map	Sequencer Button 1					
+//Map	Sequencer Button 2					
+//Map	Sequencer Button 3					
+//Map	Sequencer Button 4					
+//Map	Sequencer Button 5					
+//Map	Sequencer Button 6					
+//Map	Sequencer Button 7					
+//Map	Sequencer Button 8					
+//Map	Sequencer Button 9					
+//Map	Sequencer Button 10					
+//Map	Sequencer Button 11					
+//Map	Sequencer Button 12					
+//Map	Sequencer Button 13					
+//Map	Sequencer Button 14					
+//Map	Sequencer Button 15					
+//Map	Sequencer Button 16 					
+///BANK						
+Map	Song		Pattern Enable			
+Map	Bank A		Bank A			
+Map	Bank B		Bank B			
+Map	Bank C		Bank C			
+Map	Bank D		Bank D			
+//PATTERN						
+Map	Pattern 1		Pattern 1			
+Map	Pattern 2		Pattern 2			
+Map	Pattern 3		Pattern 3			
+Map	Pattern 4		Pattern 4			
+Map	Pattern 5		Pattern 5			
+Map	Pattern 6		Pattern 6			
+Map	Pattern 7		Pattern 7			
+Map	Pattern 8		Pattern 8			
+//Map	Pattern 9					
+//Map	Pattern 10					
+//Map	Pattern 11					
+//Map	Pattern 12					
+//Map	Pattern 13					
+//Map	Pattern 14					
+//Map	Pattern 15					
+//Map	Pattern 16					
+///PADS						
+//Map	Pad 1					
+//Map	Pad 2					
+//Map	Pad 3					
+//Map	Pad 4					
+//Map	Pad 5					
+//Map	Pad 6					
+//Map	Pad 7					
+//Map	Pad 8					
+//Map	Pad 1 Light					
+//Map	Pad 2 Light					
+//Map	Pad 3 Light					
+//Map	Pad 4 Light					
+//Map	Pad 5 Light					
+//Map	Pad 6 Light					
+//Map	Pad 7 Light					
+//Map	Pad 8 Light					
+//TRACK SELECT						
+//Map	Track Select LED 1					
+//Map	Track Select LED 2					
+//Map	Track Select LED 3					
+//Map	Track Select LED 4					
+//Map	Track Select LED 5					
+//Map	Track Select LED 6					
+//Map	Track Select LED 7					
+//Map	Track Select LED 8					
+//						
+
+Scope	Propellerheads	Thor Polysonic Synthesizer				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//TRANSPORT						
+//Map	Record Button					
+//Map	Stop Button  					
+//Map	Stop Release 					
+//Map	PausePlay Button    					
+//Map	Loop Button  					
+//TEMPO						
+//Map	Tap					
+//Map	Tempo Encoder					
+//Map	Shuffle Encoder					
+//MODE						
+//Map	Select Button					
+//Map	Pad Switch Button   					
+//MUTE SOLO						
+//Map	Mute Button  					
+//Map	Solo Button  					
+//TOUCH PAD						
+//Map	Touchpad     					
+//Map	Touchpad X					
+//Map	Touchpad Y					
+//Map	Filter Button					
+//Map	Slicer Button					
+//Map	Roller Button					
+//DIAL						
+Map	Dial		Step Sequencer Step Count			
+Map	Dial Click		Step Sequencer Direction			
+//PROGRAMMING						
+//Map	Accent Button  					
+//Map	Erase Button 					
+//Map	Pattern Previous Button					
+//Map	Pattern Next Button 					
+Map	Divide Encoder		Step Sequencer Rate			
+//Map	Move Encoder 					
+//Map	Move Click   					
+//PATTERN LED						
+//Map	Pattern LED 1					
+//Map	Pattern LED 2					
+//Map	Pattern LED 3					
+//Map	Pattern LED 4					
+//SEQUENCER						
+//Map	Sequencer Button 1					
+//Map	Sequencer Button 2					
+//Map	Sequencer Button 3					
+//Map	Sequencer Button 4					
+//Map	Sequencer Button 5					
+//Map	Sequencer Button 6					
+//Map	Sequencer Button 7					
+//Map	Sequencer Button 8					
+//Map	Sequencer Button 9					
+//Map	Sequencer Button 10					
+//Map	Sequencer Button 11					
+//Map	Sequencer Button 12					
+//Map	Sequencer Button 13					
+//Map	Sequencer Button 14					
+//Map	Sequencer Button 15					
+//Map	Sequencer Button 16 					
+//SEQUENCER RELEASE						
+Map	Sequencer Button Release 1		Pattern Step Gate 1			
+Map	Sequencer Button Release 2		Pattern Step Gate 2			
+Map	Sequencer Button Release 3		Pattern Step Gate 3			
+Map	Sequencer Button Release 4		Pattern Step Gate 4			
+Map	Sequencer Button Release 5		Pattern Step Gate 5			
+Map	Sequencer Button Release 6		Pattern Step Gate 6			
+Map	Sequencer Button Release 7		Pattern Step Gate 7			
+Map	Sequencer Button Release 8		Pattern Step Gate 8			
+Map	Sequencer Button Release 9		Pattern Step Gate 9			
+Map	Sequencer Button Release 10		Pattern Step Gate 10			
+Map	Sequencer Button Release 11		Pattern Step Gate 11			
+Map	Sequencer Button Release 12		Pattern Step Gate 12			
+Map	Sequencer Button Release 13		Pattern Step Gate 13			
+Map	Sequencer Button Release 14		Pattern Step Gate 14			
+Map	Sequencer Button Release 15		Pattern Step Gate 15			
+Map	Sequencer Button Release 16		Pattern Step Gate 16			
+//BANK						
+Map	Song		Step Sequencer Run			
+//Map	Bank A					
+//Map	Bank B					
+//Map	Bank C					
+//Map	Bank D					
+//PATTERN						
+Map	Pattern 1		Pattern Step LED 1			
+Map	Pattern 2		Pattern Step LED 2			
+Map	Pattern 3		Pattern Step LED 3			
+Map	Pattern 4		Pattern Step LED 4			
+Map	Pattern 5		Pattern Step LED 5			
+Map	Pattern 6		Pattern Step LED 6			
+Map	Pattern 7		Pattern Step LED 7			
+Map	Pattern 8		Pattern Step LED 8			
+Map	Pattern 9		Pattern Step LED 9			
+Map	Pattern 10		Pattern Step LED 10			
+Map	Pattern 11		Pattern Step LED 11			
+Map	Pattern 12		Pattern Step LED 12			
+Map	Pattern 13		Pattern Step LED 13			
+Map	Pattern 14		Pattern Step LED 14			
+Map	Pattern 15		Pattern Step LED 15			
+Map	Pattern 16		Pattern Step LED 16			
+///PADS						
+//Map	Pad 1					
+//Map	Pad 2					
+//Map	Pad 3					
+//Map	Pad 4					
+//Map	Pad 5					
+//Map	Pad 6					
+//Map	Pad 7					
+//Map	Pad 8					
+//Map	Pad 1 Light					
+//Map	Pad 2 Light					
+//Map	Pad 3 Light					
+//Map	Pad 4 Light					
+//Map	Pad 5 Light					
+//Map	Pad 6 Light					
+//Map	Pad 7 Light					
+//Map	Pad 8 Light					
+//TRACK SELECT						
+//Map	Track Select LED 1					
+//Map	Track Select LED 2					
+//Map	Track Select LED 3					
+//Map	Track Select LED 4					
+//Map	Track Select LED 5					
+//Map	Track Select LED 6					
+//Map	Track Select LED 7					
+//Map	Track Select LED 8					
+//						
+Scope	Propellerheads	RPG-8 Monophonic Arpeggiator				
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	
+//TRANSPORT						
+//Map	Record Button					
+//Map	Stop Button  					
+//Map	Stop Release 					
+//Map	PausePlay Button    					
+Map	Loop Button		Shuffle			
+//TEMPO						
+//Map	Tap					
+//Map	Tempo Encoder					
+//Map	Shuffle Encoder					
+//MODE						
+//Map	Select Button					
+//Map	Pad Switch Button   					
+//MUTE SOLO						
+//Map	Mute Button  					
+//Map	Solo Button  					
+//TOUCH PAD						
+//Map	Touchpad     					
+//Map	Touchpad X					
+//Map	Touchpad Y					
+Map	Filter Button		Hold			
+//Map	Slicer Button					
+//Map	Roller Button					
+//DIAL						
+Map	Dial		Mode			
+//Map	Dial Click   					
+//PROGRAMMING						
+//Map	Accent Button  					
+//Map	Erase Button 					
+Map	Pattern Next Button		Octave Shift Up			
+Map	Pattern Previous Button		Octave Shift Down			
+Map	Divide Encoder		Pattern Step Count			
+//Map	Move Encoder 					
+//Map	Move Click   					
+//PATTERN LED						
+//Map	Pattern LED 1					
+//Map	Pattern LED 2					
+//Map	Pattern LED 3					
+//Map	Pattern LED 4					
+//SEQUENCER BUTTONS						
+Map	Sequencer Button 1		Pattern Step 1			
+Map	Sequencer Button 2		Pattern Step 2			
+Map	Sequencer Button 3		Pattern Step 3			
+Map	Sequencer Button 4		Pattern Step 4			
+Map	Sequencer Button 5		Pattern Step 5			
+Map	Sequencer Button 6		Pattern Step 6			
+Map	Sequencer Button 7		Pattern Step 7			
+Map	Sequencer Button 8		Pattern Step 8			
+Map	Sequencer Button 9		Pattern Step 9			
+Map	Sequencer Button 10		Pattern Step 10			
+Map	Sequencer Button 11		Pattern Step 11			
+Map	Sequencer Button 12		Pattern Step 12			
+Map	Sequencer Button 13		Pattern Step 13			
+Map	Sequencer Button 14		Pattern Step 14			
+Map	Sequencer Button 15		Pattern Step 15			
+Map	Sequencer Button 16		Pattern Step 16			
+//BANK						
+Map	Song		Pattern Enable			
+//Map	Bank A					
+//Map	Bank B					
+//Map	Bank C					
+//Map	Bank D					
+//PATTERN						
+//Map	Pattern 1					
+//Map	Pattern 2					
+//Map	Pattern 3					
+//Map	Pattern 4					
+//Map	Pattern 5					
+//Map	Pattern 6					
+//Map	Pattern 7					
+//Map	Pattern 8					
+//Map	Pattern 9					
+//Map	Pattern 10					
+//Map	Pattern 11					
+//Map	Pattern 12					
+//Map	Pattern 13					
+//Map	Pattern 14					
+//Map	Pattern 15					
+//Map	Pattern 16					
+///PADS						
+//Map	Pad 1					
+//Map	Pad 2					
+//Map	Pad 3					
+//Map	Pad 4					
+//Map	Pad 5					
+//Map	Pad 6					
+//Map	Pad 7					
+//Map	Pad 8					
+//Map	Pad 1 Light					
+//Map	Pad 2 Light					
+//Map	Pad 3 Light					
+//Map	Pad 4 Light					
+//Map	Pad 5 Light					
+//Map	Pad 6 Light					
+//Map	Pad 7 Light					
+//Map	Pad 8 Light					
+//TRACK SELECT						
+//Map	Track Select LED 1					
+//Map	Track Select LED 2					
+//Map	Track Select LED 3					
+//Map	Track Select LED 4					
+//Map	Track Select LED 5					
+//Map	Track Select LED 6					
+//Map	Track Select LED 7					
+//Map	Track Select LED 8					
+//						
