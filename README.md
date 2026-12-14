@@ -1,6 +1,6 @@
 # Arturia Spark — Reason Remote Codecs
 
-Deprecated Reason Remote files for using the Arturia Spark drum controller with Reason. No longer in development; kept here as an archive.
+Reason Remote files for using the Arturia Spark drum controller with Reason. Not actively developed.
 
 The codecs and maps are my own work, written 2017–2023.
 
